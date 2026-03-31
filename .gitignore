@@ -1,0 +1,12 @@
+# Large data files
+customerdataset.csv
+master_dataset_enriched.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.qodo/
